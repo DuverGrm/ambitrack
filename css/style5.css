@@ -1,0 +1,70 @@
+
+.form-section, .map-section {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    width: 48%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.form-section h2 {
+    font-size: 28px;
+    color: #2a4d3a;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b6d8c0;
+    border-radius: 8px;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #22b573;
+    box-shadow: 0 0 6px rgba(34,181,115,0.4);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #22b573;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #13965c;
+}
+
+.map-section #map {
+    width: 100%;
+    height: 320px;
+    border-radius: 10px;
+    border: 2px solid #b6d8c0;
+}
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+    .form-section, .map-section {
+        width: 100%;
+    }
+}
+
+
+ 
